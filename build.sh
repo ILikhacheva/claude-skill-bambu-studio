@@ -9,10 +9,12 @@ bad = []
 for path in sys.stdin.read().split("\0"):
     if not path:
         continue
-    text = open(path, errors="replace").read()
+    raw = open(path, "rb").read()
+    binary = b"\0" in raw[:8192]
+    text = raw.decode("latin-1" if binary else "utf-8", errors="replace")
     for n, line in enumerate(text.splitlines(), 1):
         hits = [p for p in patterns if re.search(p, line, re.I)]
-        if re.search("[\u0400-\u04FF]", line):
+        if not binary and re.search("[\u0400-\u04FF]", line):
             hits.append("cyrillic")
         if hits:
             bad.append(f"{path}:{n}: {hits}")
