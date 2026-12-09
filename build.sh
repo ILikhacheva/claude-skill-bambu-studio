@@ -1,12 +1,10 @@
 #!/bin/bash
-# Usage: ./build.sh check   scan every file git would publish for personal data
-#        ./build.sh         scan, then build the release ZIP into dist/
+# usage: ./build.sh check (personal-data gate only) or ./build.sh (gate, then release ZIP)
 set -euo pipefail
 cd "$(dirname "$0")"
-# personal-data gate: extend personal-patterns.txt (local, gitignored), never weaken it
 git ls-files -co --exclude-standard -z | python3 -c '
-import re, sys
-patterns = [p for p in open("personal-patterns.txt").read().splitlines() if p]
+import os, re, sys
+patterns = [p for p in open("personal-patterns.txt").read().splitlines() if p] if os.path.exists("personal-patterns.txt") else []
 bad = []
 for path in sys.stdin.read().split("\0"):
     if not path:

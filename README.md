@@ -1,6 +1,7 @@
 # Bambu Studio CLI skill for Claude Code (unofficial)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-%E2%98%95-FFDD00)](https://buymeacoffee.com/innalab)
 
 Claude slices your model with the Bambu Studio you already have installed, without opening its window, and tells you the print time, the grams, whether the part needs supports and whether it fits your printer. Every slice goes through an acceptance check first, because Bambu Studio's command line says "Success." for several kinds of wrong result.
 
@@ -83,7 +84,7 @@ Changes are listed in `CHANGELOG.md`.
 
 ## Made by InnaLab
 
-[InnaLab](https://innalab.com/?utm_source=github&utm_medium=readme&utm_campaign=bambu-skill) is a small 3D design and printing studio in Finland. We model replacement parts and print them on a Bambu Lab H2S, and this skill is how we plan prints now. Our coffee carafe handle, for example: 4 h 01 min and 72.1 g of PETG with supports.
+[InnaLab](https://innalab.com/?utm_source=github&utm_medium=readme&utm_campaign=bambu-skill) is a 3D modelling and prototyping studio in Finland. We turn drawings into CAD models and print parts on a Bambu Lab H2S, and this skill is how we plan prints now. Our coffee carafe handle, for example: 4 h 01 min and 72.1 g of PETG with supports.
 
 - Need a part modelled or printed: [innalab.com](https://innalab.com/?utm_source=github&utm_medium=readme&utm_campaign=bambu-skill)
 - Videos about our prints: [YouTube @innalab.studio](https://www.youtube.com/@innalab.studio)
