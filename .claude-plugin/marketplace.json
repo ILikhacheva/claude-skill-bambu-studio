@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "innalab",
+  "description": "Claude Code skills from InnaLab, a 3D design and printing studio",
+  "owner": {
+    "name": "InnaLab"
+  },
+  "plugins": [
+    {
+      "name": "bambu-studio-cli",
+      "description": "Slice with your own Bambu Studio from Claude Code and get print time, grams, supports and fit, checked against the wrong results the command line reports as success. Unofficial.",
+      "author": {
+        "name": "InnaLab"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/ILikhacheva/claude-skill-bambu-studio",
+      "license": "MIT",
+      "source": "./",
+      "strict": false,
+      "skills": ["./"]
+    }
+  ]
+}
