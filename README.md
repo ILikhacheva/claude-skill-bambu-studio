@@ -5,7 +5,7 @@
 
 ![Claude Code slices a 3MF project with the skill and answers with time, grams and whether supports are needed](docs/demo.gif)
 
-*A real run from our [coffee carafe handle](https://www.youtube.com/@innalab.studio) video, shortened and re-typeset: one 3MF project for a Bambu Lab H2S, sliced as it is, without supports and in two ASA presets.*
+*A real run from our [coffee carafe handle video](https://www.youtube.com/watch?v=PJXzUqJB2f8), shortened and re-typeset: one 3MF project for a Bambu Lab H2S, sliced as it is, without supports and in two ASA presets.*
 
 Claude slices your model with the Bambu Studio you already have installed, without opening its window, and tells you the print time, the grams, whether the part needs supports and whether it fits your printer. Every slice goes through an acceptance check first, because Bambu Studio's command line says "Success." for several kinds of wrong result.
 
