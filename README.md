@@ -91,7 +91,7 @@ Changes are listed in `CHANGELOG.md`.
 [InnaLab](https://innalab.com/?utm_source=github&utm_medium=readme&utm_campaign=bambu-skill) is a 3D modelling and prototyping studio in Finland. We turn drawings into CAD models and print parts on a Bambu Lab H2S, and this skill is how we plan prints now. Our coffee carafe handle, for example: 4 h 01 min and 72.1 g of PETG with supports.
 
 - Need a part modelled or printed: [innalab.com](https://innalab.com/?utm_source=github&utm_medium=readme&utm_campaign=bambu-skill)
-- Free browser generators for a QR keychain and a lithophane, STL and 3MF: [design.innalab.com/tools](https://design.innalab.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=bambu-skill)
+- Free browser generators for a QR plate or sign and a lithophane, STL and 3MF: [design.innalab.com/tools](https://design.innalab.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=bambu-skill)
 - Videos about our prints: [YouTube @innalab.studio](https://www.youtube.com/@innalab.studio)
 - Files for your own printer: [InnaLab on Etsy](https://www.etsy.com/shop/InnaLab)
 
